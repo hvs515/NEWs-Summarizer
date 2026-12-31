@@ -1,7 +1,7 @@
 # NLP-based News Article Summarizer
 
-[![tests](https://github.com/hvs515/MUJ-DS-23FE10CDS00400/actions/workflows/tests.yml/badge.svg)](https://github.com/hvs515/MUJ-DS-23FE10CDS00400/actions/workflows/tests.yml)
-<a href="https://colab.research.google.com/github/hvs515/MUJ-DS-23FE10CDS00400/blob/main/notebooks/news.ipynb"><img src="https://colab.research.google.com/assets/colab-badge.svg" alt="Open In Colab"/></a>
+[![tests](https://github.com/hvs515/NEWs-Summarizer/actions/workflows/tests.yml/badge.svg)](https://github.com/hvs515/NEWs-Summarizer/actions/workflows/tests.yml)
+<a href="https://colab.research.google.com/github/hvs515/NEWs-Summarizer/blob/main/notebooks/news.ipynb"><img src="https://colab.research.google.com/assets/colab-badge.svg" alt="Open In Colab"/></a>
 
 Capstone project for the **Batch F NLP training program**. The system takes a raw news article and returns a headline, a summary, five key points, sentiment, named entities, text statistics, and automatic checks on the quality of the summary.
 
@@ -11,13 +11,13 @@ Capstone project for the **Batch F NLP training program**. The system takes a ra
 |---|---|
 | Name | Harshvardhan Saxena |
 | Registration Number | 23FE10CDS00400 |
-| Branch | _<your branch>_ |
+| Branch | Computer Science Engineering (Data Science) |
 | Batch | F |
 | Project Title | NLP-based News Article Summarizer |
 | GitHub Username | [hvs515](https://github.com/hvs515) |
 | Instructor | [sandeepmbm](https://github.com/sandeepmbm) |
-| Training Program | _<program name>_ – NLP Capstone |
-| Capstone (team) repository | _<link to team capstone repo>_ |
+| Training Program | Batch F NLP training program – NLP Capstone |
+| Capstone (team) repository | To be added |
 
 ## Features
 
@@ -143,8 +143,8 @@ It prints a report for each article and can also save the raw results with `--js
 Requirements: Python 3.10 or newer.
 
 ```bash
-git clone https://github.com/hvs515/MUJ-DS-23FE10CDS00400.git
-cd MUJ-DS-23FE10CDS00400
+git clone https://github.com/hvs515/NEWs-Summarizer.git
+cd NEWs-Summarizer
 python -m venv .venv
 source .venv/bin/activate          # Windows: .venv\Scripts\activate
 pip install -r requirements.txt
