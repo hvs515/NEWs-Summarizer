@@ -86,8 +86,4 @@ Future work:
 
 ## 7. Team contributions
 
-| Member | Role / contributions |
-|---|---|
-| _<name>_ | _<e.g. model development, prompt design>_ |
-| _<name>_ | _<e.g. testing, documentation>_ |
-| _<name>_ | _<e.g. frontend, deployment>_ |
+To be added.
